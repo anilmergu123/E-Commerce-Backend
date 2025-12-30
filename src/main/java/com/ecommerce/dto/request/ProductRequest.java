@@ -12,7 +12,7 @@ import lombok.NoArgsConstructor;
 import lombok.Setter;
 
 import java.math.BigDecimal;
-
+// i made this change from Git
 @Getter
 @Setter
 @NoArgsConstructor
